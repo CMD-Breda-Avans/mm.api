@@ -1,0 +1,13 @@
+# macOS / Windows
+**/.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+
+# Local API keys (never commit)
+keys.json
